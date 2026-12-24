@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jannewton.github.io/sitemap.xml
